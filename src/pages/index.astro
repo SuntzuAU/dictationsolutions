@@ -34,7 +34,7 @@ const EXCLUDE_FROM_GLANCE = new Set([
 ]);
 const darkBoxProducts = site.products?.filter(p => !EXCLUDE_FROM_GLANCE.has(p.slug));
 
-const recentPosts = (await getCollection('blog'))
+const recentPosts = (await getCollection('news'))
   .sort((a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime())
   .slice(0, 3);
 
@@ -54,7 +54,7 @@ const benefitIcons = [
     <title>{site.branding.metaTitle}</title>
     <meta name="description" content={site.branding.metaDesc} />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href={site.domain} />
+    <link rel="canonical" href={site.domain + "/"} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={site.branding.metaTitle} />
     <meta property="og:description" content={site.branding.metaDesc} />
@@ -423,7 +423,7 @@ const benefitIcons = [
               {darkBoxProducts?.map((p) => {
                 const isSRC = p.slug === 'cloud-speech-solutions';
                 const isDMO = p.slug === 'dragon-medical-one';
-                const href = isSRC ? 'https://www.speechrecognition.cloud' : `/${p.slug}`;
+                const href = isSRC ? 'https://www.speechrecognition.cloud' : (p.homepageOnly ? p.vraUrl : (p.slug === 'dictation-hardware' ? '/dictation-equipment/' : '/' + p.slug + '/'));
                 return isSRC ? (
                   <a href={href} target="_blank" rel="noopener" class="src-row" aria-label="Speech-to-text software — free tier available">
                     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
@@ -469,11 +469,11 @@ const benefitIcons = [
           <div class="wrap">
             <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:20px">
               <h2 style="margin:0;font-size:26px;font-weight:800">Latest from the blog</h2>
-              <a href="/news" style="font-size:14px;font-weight:700;color:var(--accent)">All articles &rarr;</a>
+              <a href="/news/" style="font-size:14px;font-weight:700;color:var(--accent)">All articles &rarr;</a>
             </div>
             <div class="grid">
               {recentPosts.map((post) => (
-                <a href={`/news/${post.slug}`} class="blog-card c4">
+                <a href={`/news/${post.slug}/`} class="blog-card c4">
                   <div class="blog-date">{new Date(post.data.date).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' })}</div>
                   <h3>{post.data.title}</h3>
                   <p>{post.data.description}</p>

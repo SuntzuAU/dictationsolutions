@@ -44,7 +44,7 @@
     },
     {
       "label": "News",
-      "url": "/news"
+      "url": "/news/"
     },
     {
       "label": "FAQ",
@@ -60,37 +60,37 @@
     "items": [
       {
         "label": "Dragon Professional 16",
-        "url": "/dragon-professional-16",
+        "url": "/dragon-professional-16/",
         "description": "Desktop speech recognition for Windows - offline capable, perpetual licence"
       },
       {
         "label": "Dragon Medical One",
-        "url": "/dragon-medical-one",
+        "url": "/dragon-medical-one/",
         "description": "Cloud AI clinical documentation for Australian doctors and healthcare teams"
       },
       {
         "label": "Dragon Professional Anywhere",
-        "url": "/dragon-professional-anywhere",
+        "url": "/dragon-professional-anywhere/",
         "description": "Cloud-based Dragon for Windows and Mac - dictate from any device"
       },
       {
         "label": "Philips SpeechLive",
-        "url": "/philips-speechlive",
+        "url": "/philips-speechlive/",
         "description": "Cloud dictation workflow platform - dictate on any device, transcribe anywhere"
       },
       {
         "label": "Cloud Speech-to-Text",
-        "url": "/speech-recognition-cloud",
+        "url": "/speech-recognition-cloud/",
         "description": "Browser-based AI transcription - 57 languages, free tier, no install"
       },
       {
         "label": "Dictation Hardware",
-        "url": "/dictation-equipment",
+        "url": "/dictation-equipment/",
         "description": "Philips and Olympus voice recorders, microphones, foot pedals and headsets"
       },
       {
         "label": "Transcription Services",
-        "url": "/transcription-services",
+        "url": "/transcription-services/",
         "description": "Professional Australian transcriptionists for medical, legal and business audio"
       }
     ]
@@ -101,7 +101,7 @@
   },
   "secondaryCTA": {
     "text": "Compare Solutions",
-    "url": "/comparison"
+    "url": "/comparison/"
   },
   "stats": [
     {
@@ -561,19 +561,19 @@
   "footerLinks": [
     {
       "label": "About",
-      "url": "/about"
+      "url": "/about/"
     },
     {
       "label": "News",
-      "url": "/news"
+      "url": "/news/"
     },
     {
       "label": "Privacy Policy",
-      "url": "/privacy"
+      "url": "/privacy/"
     },
     {
       "label": "Terms",
-      "url": "/terms"
+      "url": "/terms/"
     },
     {
       "label": "Contact",

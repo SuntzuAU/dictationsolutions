@@ -77,6 +77,6 @@ Buying through an Australian partner rather than an offshore portal means that c
 
 ## Where to start
 
-If your firm already dictates, this is an addition to a workflow you know rather than a new system to learn. If it does not, the sensible first step is understanding [how digital dictation workflows are structured](/news/what-is-digital-dictation) — the drafting layer is only as good as the dictation habits underneath it.
+If your firm already dictates, this is an addition to a workflow you know rather than a new system to learn. If it does not, the sensible first step is understanding [how digital dictation workflows are structured](/news/what-is-digital-dictation/) — the drafting layer is only as good as the dictation habits underneath it.
 
 The [Philips SpeechLive Legal AI Assistant](https://www.voicerecognition.com.au/pages/philips-speech-live-legal-ai) is launching in Australia and New Zealand in 2026, with early access and demonstrations available now for firms that want to trial it against their own document types.

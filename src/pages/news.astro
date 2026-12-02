@@ -22,7 +22,7 @@ const imgSrc = (key) => key ? `${R2_BASE}/${key}` : '';
     <title>News & Guides | {site.siteName}</title>
     <meta name="description" content="Practical guides and news on dictation, speech recognition and transcription for Australian professionals." />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href={`${site.domain}/news`} />
+    <link rel="canonical" href={`${site.domain}/news/`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" />
@@ -92,7 +92,7 @@ const imgSrc = (key) => key ? `${R2_BASE}/${key}` : '';
             </div>
           ) : (
             posts.map((post) => (
-              <a href={`/news/${post.slug}`} class="post-card">
+              <a href={`/news/${post.slug}/`} class="post-card">
                 <div class="post-thumb">
                   {post.data.heroImage
                     ? <img src={imgSrc(post.data.heroImage)} alt={post.data.heroImageAlt ?? post.data.title} loading="lazy" decoding="async" width="280" height="180" />

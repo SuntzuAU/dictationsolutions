@@ -31,7 +31,7 @@ const featureKey = "feature-dictation";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Dragon Software Australia | Speech Recognition | Dictation Solutions</title>
     <meta name="description" content="Dragon speech recognition software for Australian professionals. Dragon Professional 16, Dragon Medical One, Dragon Professional Anywhere. Authorised reseller." />
-    <link rel="canonical" href={`${site.domain}/dragon-software`} />
+    <link rel="canonical" href={`${site.domain}/dragon-software/`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" />
@@ -110,7 +110,7 @@ const featureKey = "feature-dictation";
           <p>The full range of Dragon software products for Australian professionals. Desktop, cloud, and medical editions from an authorised Nuance/Microsoft reseller.</p>
           <div class="page-hero-btns">
             <a href="/#final-cta" class="btn btn-primary btn-lg">Get a Quote</a>
-            <a href="/comparison" class="btn btn-dark btn-lg">Compare Products</a>
+            <a href="/comparison/" class="btn btn-dark btn-lg">Compare Products</a>
           </div>
         </div>
       </section>
@@ -120,7 +120,7 @@ const featureKey = "feature-dictation";
           <div class="sh"><h2>All Dragon products</h2><p>Choose the right Dragon edition for your workflow.</p></div>
           <div class="grid">
             {site.products?.filter(p => p.slug !== 'cloud-speech-solutions' && p.slug !== 'transcription-services' && p.slug !== 'dictation-hardware').map(p => (
-              <a href={`/${p.slug}`} class="product-card c4">
+              <a href={p.homepageOnly ? p.vraUrl : (p.slug === 'dictation-hardware' ? '/dictation-equipment/' : '/' + p.slug + '/')} class="product-card c4">
                 <div class="product-badge">{p.badge}</div>
                 <div class="product-title">{p.title}</div>
                 <div class="product-for">{p.bestFor}</div>

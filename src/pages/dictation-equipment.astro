@@ -33,7 +33,7 @@ const featureKey = product?.featureImageKey || "feature-hardware";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{product?.metaTitle || "Dictation Equipment Australia | Philips Olympus | Dictation Solutions"}</title>
     <meta name="description" content={product?.metaDesc || "Professional dictation hardware - Philips and Olympus recorders, microphones, foot pedals. Australian stock and support."} />
-    <link rel="canonical" href={`${site.domain}/dictation-equipment`} />
+    <link rel="canonical" href={`${site.domain}/dictation-equipment/`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" />
@@ -166,7 +166,7 @@ const featureKey = product?.featureImageKey || "feature-hardware";
       <section class="section-neutral">
         <div class="wrap">
           <div class="sh"><h2>Other solutions</h2><p>Compare other dictation and transcription solutions.</p></div>
-          <div class="other-versions">{site.products?.filter(p => p.slug !== product?.slug).map(p => (<a href={`/${p.slug}`} class="other-version-link">{p.navLabel || p.title} &mdash; {p.price}</a>))}</div>
+          <div class="other-versions">{site.products?.filter(p => p.slug !== product?.slug).map(p => (<a href={p.homepageOnly ? p.vraUrl : (p.slug === 'dictation-hardware' ? '/dictation-equipment/' : '/' + p.slug + '/')} class="other-version-link">{p.navLabel || p.title} &mdash; {p.price}</a>))}</div>
           <div style="margin-top:16px"><a href="/" class="btn btn-primary">View all solutions</a></div>
         </div>
       </section>

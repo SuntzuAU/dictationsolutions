@@ -33,7 +33,7 @@ const accentColour = c.accent || "var(--accent)";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{product.metaTitle}</title>
     <meta name="description" content={product.metaDesc} />
-    <link rel="canonical" href={`${site.domain}/${product.slug}`} />
+    <link rel="canonical" href={`${site.domain}/${product.slug}/`} />
     {site.googleAnalyticsId && (<script async src={`https://www.googletagmanager.com/gtag/js?id=${site.googleAnalyticsId}`}></script><script define:vars={{ gaId: site.googleAnalyticsId }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',gaId);</script>)}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -178,7 +178,7 @@ const accentColour = c.accent || "var(--accent)";
           </div>
         </div>
       </section>
-      <section class="also-section"><div class="wrap"><div class="sh"><h2>Also in our range</h2></div><div class="other-versions">{site.products?.filter(p => p.slug !== product.slug).map(p => (<a href={`/${p.slug}`} class="other-version-link">{p.navLabel || p.title} &mdash; {p.price}</a>))}</div></div></section>
+      <section class="also-section"><div class="wrap"><div class="sh"><h2>Also in our range</h2></div><div class="other-versions">{site.products?.filter(p => p.slug !== product.slug).map(p => (<a href={p.homepageOnly ? p.vraUrl : (p.slug === 'dictation-hardware' ? '/dictation-equipment/' : '/' + p.slug + '/')} class="other-version-link">{p.navLabel || p.title} &mdash; {p.price}</a>))}</div></div></section>
     </main>
     <Footer />
   </body>

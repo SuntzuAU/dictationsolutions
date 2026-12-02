@@ -12,29 +12,29 @@ type Item = { label: string; href: string; key: string; desc?: string };
 type Group = { label: string; key: string; href?: string; items?: Item[] };
 
 const groups: Group[] = [
-  { label: "SpeechLive",     key: "speechlive",   href: "/philips-speechlive" },
-  { label: "Legal AI",       key: "legal",        href: "/legal" },
-  { label: "Professional AI",key: "professional", href: "/professional" },
-  { label: "Speech-to-Text", key: "stt", href: "/speech-to-text", items: [
-    { label: "Dragon Professional 16",       href: "/dragon-professional-16", key: "dp16",
+  { label: "SpeechLive",     key: "speechlive",   href: "/philips-speechlive/" },
+  { label: "Legal AI",       key: "legal",        href: "/legal/" },
+  { label: "Professional AI",key: "professional", href: "/professional/" },
+  { label: "Speech-to-Text", key: "stt", href: "/speech-to-text/", items: [
+    { label: "Dragon Professional 16",       href: "/dragon-professional-16/", key: "dp16",
       desc: "Desktop speech recognition for Windows" },
-    { label: "Dragon Medical One",           href: "/dragon-medical-one", key: "dmo",
+    { label: "Dragon Medical One",           href: "/dragon-medical-one/", key: "dmo",
       desc: "Cloud clinical documentation for healthcare" },
-    { label: "Dragon Copilot",               href: "/dragon-copilot", key: "copilot",
+    { label: "Dragon Copilot",               href: "/dragon-copilot/", key: "copilot",
       desc: "Ambient AI clinical assistant — coming to Australia 2027" },
-    { label: "Dragon Anywhere (end of life)",href: "/dragon-professional-anywhere", key: "dpa",
+    { label: "Dragon Anywhere (end of life)",href: "/dragon-professional-anywhere/", key: "dpa",
       desc: "Retiring this year — see the replacement" },
-    { label: "All Dragon software",          href: "/dragon-software", key: "dragon",
+    { label: "All Dragon software",          href: "/dragon-software/", key: "dragon",
       desc: "Compare the full Dragon range" },
-    { label: "SpeechRecognition.cloud",      href: "/speech-recognition-cloud", key: "src",
+    { label: "SpeechRecognition.cloud",      href: "/speech-recognition-cloud/", key: "src",
       desc: "Browser based, 57 languages, free tier" },
-    { label: "Dictation hardware",           href: "/dictation-equipment", key: "hw",
+    { label: "Dictation hardware",           href: "/dictation-equipment/", key: "hw",
       desc: "Philips and Olympus recorders, mics, pedals" },
-    { label: "Transcription services",       href: "/transcription-services", key: "ts",
+    { label: "Transcription services",       href: "/transcription-services/", key: "ts",
       desc: "Australian transcriptionists" },
   ]},
-  { label: "Compare", key: "compare", href: "/comparison" },
-  { label: "News",    key: "news",    href: "/news" },
+  { label: "Compare", key: "compare", href: "/comparison/" },
+  { label: "News",    key: "news",    href: "/news/" },
 ];
 
 const isOn = (g: Group) =>
@@ -72,7 +72,7 @@ const isOn = (g: Group) =>
       ))}
     </nav>
 
-    <a href="/legal#register" class="sn-cta">Book a demo</a>
+    <a href="/legal/#register" class="sn-cta">Book a demo</a>
 
     <details class="sn-mobile">
       <summary aria-label="Menu"><span></span><span></span><span></span></summary>
@@ -83,8 +83,8 @@ const isOn = (g: Group) =>
             {g.items.map((i) => <a href={i.href}>{i.label}</a>)}
           </div>
         ) : <a href={g.href} class="sn-dtop">{g.label}</a>)}
-        <a href="/support" class="sn-dtop">Support</a>
-        <a href="/legal#register" class="sn-drawer-cta">Book a demo</a>
+        <a href="/support/" class="sn-dtop">Support</a>
+        <a href="/legal/#register" class="sn-drawer-cta">Book a demo</a>
       </div>
     </details>
   </div>

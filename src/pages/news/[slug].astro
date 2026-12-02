@@ -27,11 +27,11 @@ const imgSrc = (key) => key ? `${R2_BASE}/${key}` : '';
     <title>{post.data.title} | {site.siteName}</title>
     <meta name="description" content={post.data.description} />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href={`${site.domain}/news/${post.slug}`} />
+    <link rel="canonical" href={`${site.domain}/news/${post.slug}/`} />
     <meta property="og:type" content="article" />
     <meta property="og:title" content={post.data.title} />
     <meta property="og:description" content={post.data.description} />
-    <meta property="og:url" content={`${site.domain}/news/${post.slug}`} />
+    <meta property="og:url" content={`${site.domain}/news/${post.slug}/`} />
     {post.data.heroImage && <meta property="og:image" content={imgSrc(post.data.heroImage)} />}
     {post.data.heroImage && <link rel="preload" as="image" href={imgSrc(post.data.heroImage)} fetchpriority="high" />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -108,7 +108,7 @@ const imgSrc = (key) => key ? `${R2_BASE}/${key}` : '';
       )}
       <div class="article-header">
         <div class="article-wrap">
-          <div class="breadcrumb"><a href="/news">&larr; News &amp; Guides</a></div>
+          <div class="breadcrumb"><a href="/news/">&larr; News &amp; Guides</a></div>
           <h1>{post.data.title}</h1>
           <div class="article-meta">{new Date(post.data.date).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' })} &bull; {post.data.author}</div>
         </div>
@@ -128,7 +128,7 @@ const imgSrc = (key) => key ? `${R2_BASE}/${key}` : '';
               <img src={imgSrc(post.data.breakImage2)} alt={post.data.breakImage2Alt ?? ''} loading="lazy" decoding="async" width="740" height="400" />
             </div>
           )}
-          <a href="/news" class="back-link">&larr; Back to News &amp; Guides</a>
+          <a href="/news/" class="back-link">&larr; Back to News &amp; Guides</a>
         </div>
       </div>
 

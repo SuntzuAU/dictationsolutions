@@ -68,6 +68,6 @@ The right dictation solution depends on three things: your document volume, your
 
 For a sole practitioner dictating a handful of letters a week, a USB microphone and Dragon Professional may be all that is needed. For a specialist practice with high patient volume and a transcription team, a cloud workflow platform with dedicated hardware is the better fit. For a large health system, Dragon Medical One or an ambient AI platform may be the most scalable option. This overview of [Dragon Medical One for Australian practices](https://www.dragonmedicalone.au) explains how the cloud subscription and clinical software integrations work.
 
-If you are building out your broader productivity workflow, it is worth reading about [the productivity stack professionals need before starting their AI journey](/news/productivity-stack-before-ai) -- voice input is just one piece of a well-structured setup.
+If you are building out your broader productivity workflow, it is worth reading about [the productivity stack professionals need before starting their AI journey](/news/productivity-stack-before-ai/) -- voice input is just one piece of a well-structured setup.
 
 [Speech recognition software Australia](https://www.voicerecognition.com.au) -- Voice Recognition Australia has been helping Australian professionals choose and implement dictation solutions since 2003. If you are unsure which approach suits your practice or business, the team can advise based on your specific workflow.

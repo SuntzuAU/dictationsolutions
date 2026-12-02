@@ -121,4 +121,4 @@ Whatever you buy, a few things make a disproportionate difference.
 
 **Test with your actual work.** Dictate a real document, not a test sentence. The vocabulary you actually use is the only benchmark that means anything.
 
-If you want to talk through which unit suits your setup, or you want to see the full range, our [dictation equipment](/dictation-equipment) page has the current stock. And if you are still deciding on the software side, it is worth knowing that a good microphone will improve results with anything you run — the microphone is the part of the chain that everything else depends on.
+If you want to talk through which unit suits your setup, or you want to see the full range, our [dictation equipment](/dictation-equipment/) page has the current stock. And if you are still deciding on the software side, it is worth knowing that a good microphone will improve results with anything you run — the microphone is the part of the chain that everything else depends on.
